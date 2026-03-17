@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables (security risk!)
+.env
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# Build folders (if using TypeScript)
+dist/
+build/
+
+# OS metadata
+.DS_Store
+Thumbs.db
